@@ -1,0 +1,18 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow: /wp-login.php
+Disallow: /wp-admin/
+Crawl-delay: 600
+
+Disallow: /wp-content/uploads/2025/03/ANNUAL-REPORT-2023-2024.pdf
+Disallow: /wp-content/uploads/2025/03/ANNUAL-REPORT-2022-2023.pdf
+Disallow: /wp-content/uploads/2025/03/ANNUAL-REPORT-2021-2022.pdf
+Disallow: /wp-content/uploads/2025/03/Finanzbericht-2021_2022.pdf
+Disallow: /wp-content/uploads/2025/03/Finanzbericht-2022_2023.pdf
+Disallow: /wp-content/uploads/2025/03/Finanzbericht-2023_2024.pdf
+
+
+Sitemap: https://adfinternational.org/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

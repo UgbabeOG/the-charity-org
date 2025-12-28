@@ -1,0 +1,57 @@
+.elementor-kit-20{--e-global-color-primary:#AF272F;--e-global-color-secondary:#858285;--e-global-color-text:#54575C;--e-global-color-accent:#AF272F;--e-global-color-1976908:#AF272F;--e-global-color-859cee1:#ECE3E3;--e-global-color-828d3b2:#D8D8D842;--e-global-color-c1b40df:#FFFFFF;--e-global-color-ea00f11:#001A72;--e-global-color-83b4ced:#1D4289;--e-global-color-01e759e:#DAAA00;--e-global-color-2fc7b4d:#00859B;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-size:40px;--e-global-typography-primary-font-weight:400;--e-global-typography-secondary-font-family:"Roboto";--e-global-typography-secondary-font-size:36px;--e-global-typography-secondary-font-weight:400;--e-global-typography-secondary-line-height:1.3em;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-size:16px;--e-global-typography-text-font-weight:300;--e-global-typography-text-line-height:1.3em;--e-global-typography-text-letter-spacing:1px;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;--e-global-typography-5916e0c-font-family:"Roboto";--e-global-typography-5916e0c-font-size:1rem;--e-global-typography-5916e0c-font-weight:300;--e-global-typography-5916e0c-line-height:1.3em;--e-global-typography-5916e0c-letter-spacing:1px;--e-global-typography-5916e0c-word-spacing:1px;font-family:"Roboto", Sans-serif;font-size:14px;font-weight:400;letter-spacing:0px;}.elementor-kit-20 e-page-transition{background-color:#FFBC7D;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){margin-block-end:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Regular.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Bold.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Medium.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Italic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Light.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 700;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-BoldItalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 300;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-LightItalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: ;
+}
+/* End Custom Fonts CSS */

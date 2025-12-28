@@ -1,0 +1,61 @@
+.elementor-64034 .elementor-element.elementor-element-c5c116b > .elementor-widget-container{background-color:#F6F6F6;padding:20px 10px 10px 2px;}.elementor-64034 .elementor-element.elementor-element-c5c116b{color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-ba9c977{font-size:16px;font-weight:300;line-height:1.3em;color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-84cdf53{margin-top:-16px;margin-bottom:0px;}.elementor-64034 .elementor-element.elementor-element-fa53f7f > .elementor-element-populated{margin:0px 0px 0px -8px;--e-column-margin-right:0px;--e-column-margin-left:-8px;}.elementor-64034 .elementor-element.elementor-element-9462e9d{font-size:16px;font-weight:300;line-height:1.3em;color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-d5c25bf{width:var( --container-widget-width, 91.398% );max-width:91.398%;--container-widget-width:91.398%;--container-widget-flex-grow:0;}.elementor-64034 .elementor-element.elementor-element-d5c25bf .elementor-wrapper{--video-aspect-ratio:1.77777;}.elementor-64034 .elementor-element.elementor-element-013454f > .elementor-widget-container{margin:-16px 0px 0px 0px;}.elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote__content{color:var( --e-global-color-text );font-family:"Roboto", Sans-serif;font-size:26px;font-weight:400;line-height:1.3em;word-spacing:0px;}.elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote__author{font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );}.elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote{border-color:var( --e-global-color-1976908 );}body:not(.rtl) .elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote{border-left-width:5px;}body.rtl .elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote{border-right-width:5px;}.elementor-64034 .elementor-element.elementor-element-9c663e4 > .elementor-widget-container{margin:-10px 0px 0px 0px;}.elementor-64034 .elementor-element.elementor-element-9c663e4{font-size:16px;font-weight:300;line-height:1.3em;color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-84d2163 > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-64034 .elementor-element.elementor-element-84d2163 .elementor-heading-title{font-size:18px;font-weight:700;}.elementor-64034 .elementor-element.elementor-element-0e6bb4c > .elementor-widget-container{margin:0px 0px 0px 0px;}.elementor-64034 .elementor-element.elementor-element-0e6bb4c{font-size:16px;font-weight:300;line-height:1.3em;color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-6f3b44c{--divider-border-style:solid;--divider-color:#000;--divider-border-width:1px;}.elementor-64034 .elementor-element.elementor-element-6f3b44c .elementor-divider-separator{width:100%;}.elementor-64034 .elementor-element.elementor-element-6f3b44c .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-64034 .elementor-element.elementor-element-0bef0ef{font-size:16px;font-weight:300;color:var( --e-global-color-text );}.elementor-64034 .elementor-element.elementor-element-cf246b5 .e-gallery-item:hover .elementor-gallery-item__overlay, .elementor-64034 .elementor-element.elementor-element-cf246b5 .e-gallery-item:focus .elementor-gallery-item__overlay{background-color:rgba(0,0,0,0.5);}.elementor-64034 .elementor-element.elementor-element-cf246b5{--image-transition-duration:800ms;--overlay-transition-duration:800ms;--content-text-align:center;--content-padding:20px;--content-transition-duration:800ms;--content-transition-delay:800ms;}@media(max-width:767px){.elementor-64034 .elementor-element.elementor-element-013454f .elementor-blockquote__content{font-size:20px;}}@media(min-width:768px){.elementor-64034 .elementor-element.elementor-element-fa53f7f{width:33.154%;}.elementor-64034 .elementor-element.elementor-element-bc7673a{width:66.846%;}}/* Start custom CSS for video, class: .elementor-element-d5c25bf */.elementor-video {
+    height: 100%;
+}/* End custom CSS */
+/* Start JX Custom Fonts CSS *//* End JX Custom Fonts CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Regular.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Bold.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Medium.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Italic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-Light.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 700;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-BoldItalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 300;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Roboto-LightItalic.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: ;
+}
+/* End Custom Fonts CSS */

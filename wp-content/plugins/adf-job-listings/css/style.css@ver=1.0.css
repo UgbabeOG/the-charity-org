@@ -1,0 +1,86 @@
+.adf-open-positions {
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0 20px 20px;
+    -moz-column-break-inside: avoid;
+    break-inside: avoid-column;
+}
+
+.adf-open-positions li {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.adf-location-card {
+    border-radius: 8px;
+    box-shadow: 0 0 20px 1px rgba(0, 0, 0, .1);
+    margin-bottom: 20px;
+    transition: box-shadow .1s ease, border .1s ease;
+    -moz-column-break-inside: avoid;
+    background-color: #fff;
+    break-inside: avoid-column;
+}
+
+.adf-job-feed {
+    -moz-column-count: 1;
+    column-count: 1;
+}
+
+@media (min-width: 768px) {
+    .adf-job-feed {
+        -moz-column-count: var(--column-count);
+        column-count: var(--column-count);
+    }
+}
+
+.adf-job-location {
+    color: #353535;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.adf-job-btn {
+    background-color: #af272f;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 10px 20px;
+    width: 100%;
+}
+
+/* Updated hover color */
+.adf-job-btn:hover {
+    background-color: #8A1E1E;
+    color: #fff;
+}
+
+.adf-job-location-heading {
+    border-bottom: 1px solid #ebebeb;
+    margin-bottom: 20px;
+    padding: 10px 20px 0;
+    position: relative;
+}
+
+.adf-job-location-icon {
+    fill: #af272f;
+    align-items: center;
+    display: inline-flex;
+    height: 20px;
+    vertical-align: middle;
+    width: 20px;
+}
+
+/* Override block to make sure it always works */
+.adf-job-btn:hover,
+.adf-job-btn:focus,
+.adf-job-btn:active {
+    background-color: #8A1E1E !important;
+    color: #fff !important;
+}

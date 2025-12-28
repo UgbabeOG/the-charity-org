@@ -1,0 +1,16 @@
+.elementor-195 .elementor-element.elementor-element-044fc58 > .elementor-widget-container{padding:35px 0px 35px 0px;}.elementor-195 .elementor-element.elementor-element-044fc58{text-align:left;}.elementor-195 .elementor-element.elementor-element-044fc58 .elementor-heading-title{color:#54575C;}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-post__thumbnail__link{padding-bottom:calc( 1.05 * 100% );}.elementor-195 .elementor-element.elementor-element-3d77a41:after{content:"1.05";position:absolute;color:transparent;}.elementor-195 .elementor-element.elementor-element-3d77a41{--grid-row-gap:32px;--grid-column-gap:32px;}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio-item__img, .elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio-item__overlay{border-radius:200px 200px 200px 200px;}.elementor-195 .elementor-element.elementor-element-3d77a41 a .elementor-portfolio-item__overlay{background-color:var( --e-global-color-1976908 );}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio-item__title{font-family:"Merriweather", Sans-serif;font-weight:700;}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio__filter{color:var( --e-global-color-text );font-family:"Merriweather", Sans-serif;font-weight:700;}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio__filter.elementor-active{color:var( --e-global-color-1976908 );}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio__filter:not(:last-child){margin-right:calc(10px/2);}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio__filter:not(:first-child){margin-left:calc(10px/2);}.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio__filters{margin-bottom:10px;}@media(max-width:767px){.elementor-195 .elementor-element.elementor-element-3d77a41 .elementor-portfolio-item__title{font-size:16px;}}/* Start JX Custom Fonts CSS *//* End JX Custom Fonts CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Merriweather';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Merriweather-Regular.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Merriweather';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('https://adfinternational.org/wp-content/uploads/2024/03/Merriweather-Bold.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
