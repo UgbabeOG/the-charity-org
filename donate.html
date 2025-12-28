@@ -853,7 +853,20 @@ fieldset#give_mailchimp_16551 {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-a49926c elementor-widget elementor-widget-wp-widget-give_forms_widget" data-id="a49926c" data-element_type="widget" data-widget_type="wp-widget-give_forms_widget.default">
 				<div class="elementor-widget-container">
-					<div class="jupiterx-widget widget_give_forms_widget"><div class="jupiterx-widget-content"><div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=20021' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=20021' data-src='.' data-givewp-embed-id='give-form-shortcode-1' data-form-format='onpage' data-open-form-button='Continue' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div></div></div>				</div>
+					<div class="jupiterx-widget widget_give_forms_widget"><div class="jupiterx-widget-content"><div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=20021' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=20021' data-src='.' data-givewp-embed-id='give-form-shortcode-1' data-form-format='onpage' data-open-form-button='Continue' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div>
+<!-- Static Donation Form (fallback for offline/local viewing) -->
+<div id="static-donation-form-container-1"></div>
+<script>
+(function() {
+  fetch('donation_fragment.html')
+    .then(response => response.text())
+    .then(html => {
+      document.getElementById('static-donation-form-container-1').innerHTML = html;
+    })
+    .catch(err => console.log('Could not load donation fragment:', err));
+})();
+</script>
+</div></div>				</div>
 				</div>
 					</div>
 		</div>
@@ -1262,7 +1275,20 @@ fieldset#give_mailchimp_16551 {
 					<div class="elementor-background-overlay"></div>
 						<div class="elementor-element elementor-element-177c190 elementor-widget elementor-widget-wp-widget-give_forms_widget" data-id="177c190" data-element_type="widget" data-widget_type="wp-widget-give_forms_widget.default">
 				<div class="elementor-widget-container">
-					<div class="jupiterx-widget widget_give_forms_widget"><div class="jupiterx-widget-content"><div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=20021' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=20021' data-src='.' data-givewp-embed-id='give-form-shortcode-3' data-form-format='onpage' data-open-form-button='Continue' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div></div></div>				</div>
+					<div class="jupiterx-widget widget_give_forms_widget"><div class="jupiterx-widget-content"><div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=20021' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=20021' data-src='.' data-givewp-embed-id='give-form-shortcode-3' data-form-format='onpage' data-open-form-button='Continue' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div>
+<!-- Static Donation Form (fallback for offline/local viewing) -->
+<div id="static-donation-form-container-2"></div>
+<script>
+(function() {
+  fetch('donation_fragment.html')
+    .then(response => response.text())
+    .then(html => {
+      document.getElementById('static-donation-form-container-2').innerHTML = html;
+    })
+    .catch(err => console.log('Could not load donation fragment:', err));
+})();
+</script>
+</div></div>				</div>
 				</div>
 					</div>
 		</div>
