@@ -2318,7 +2318,20 @@ We&#039;ve raised &pound;165,890.00 of &pound;300,000.00.	</div>
 
 
 
-  <div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=79293' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=79293' data-src='.' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #001a72; --givewp-secondary-color: #daa000;'></div>  <!-- Standard fallback -->
+  <div class='root-data-givewp-embed' data-form-locale='en' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=79293' data-form-view-url='https://adfinternational.org/?givewp-route=donation-form-view&form-id=79293' data-src='.' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #001a72; --givewp-secondary-color: #daa000;'></div>
+<!-- Static Donation Form (fallback for offline/local viewing) -->
+<div id="static-donation-form-index@p=78993"></div>
+<script>
+(function() {
+  fetch('./donation_fragment.html')
+    .then(response => response.text())
+    .then(html => {
+      document.getElementById('static-donation-form-index@p=78993').innerHTML = html;
+    })
+    .catch(err => console.log('Could not load donation fragment:', err));
+})();
+</script>
+  <!-- Standard fallback -->
 
 </div>
 						</div>

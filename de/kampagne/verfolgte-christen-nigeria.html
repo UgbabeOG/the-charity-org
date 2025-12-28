@@ -2555,7 +2555,20 @@ fieldset#give_mailchimp_16551 {
 				</div>
 				<div class="elementor-element elementor-element-1b5a7f5 elementor-widget elementor-widget-shortcode" data-id="1b5a7f5" data-element_type="widget" data-widget_type="shortcode.default">
 				<div class="elementor-widget-container">
-							<div class="elementor-shortcode"><div class='root-data-givewp-embed' data-form-locale='de_DE' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=62889' data-form-view-url='https://adfinternational.org/de/?givewp-route=donation-form-view&form-id=62889' data-src='..' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div></div>
+							<div class="elementor-shortcode"><div class='root-data-givewp-embed' data-form-locale='de_DE' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=62889' data-form-view-url='https://adfinternational.org/de/?givewp-route=donation-form-view&form-id=62889' data-src='..' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #001a72;'></div>
+<!-- Static Donation Form (fallback for offline/local viewing) -->
+<div id="static-donation-form-verfolgte-christen-nigeria"></div>
+<script>
+(function() {
+  fetch('../../donation_fragment.html')
+    .then(response => response.text())
+    .then(html => {
+      document.getElementById('static-donation-form-verfolgte-christen-nigeria').innerHTML = html;
+    })
+    .catch(err => console.log('Could not load donation fragment:', err));
+})();
+</script>
+</div>
 						</div>
 				</div>
 					</div>

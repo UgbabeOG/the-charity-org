@@ -2632,7 +2632,20 @@ We&#039;ve raised &pound;3,123.00 of &pound;5,000.00	</div>
 				</div>
 				<div class="elementor-element elementor-element-719a07f elementor-widget elementor-widget-shortcode" data-id="719a07f" data-element_type="widget" data-widget_type="shortcode.default">
 				<div class="elementor-widget-container">
-							<div class="elementor-shortcode"><div class='root-data-givewp-embed' data-form-locale='de_DE' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=78465' data-form-view-url='https://adfinternational.org/de/?givewp-route=donation-form-view&form-id=78465' data-src='..' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #5F7385;'></div></div>
+							<div class="elementor-shortcode"><div class='root-data-givewp-embed' data-form-locale='de_DE' data-form-url='https://adfinternational.org/?post_type=give_forms&#038;p=78465' data-form-view-url='https://adfinternational.org/de/?givewp-route=donation-form-view&form-id=78465' data-src='..' data-givewp-embed-id='give-form-shortcode-1' data-form-format='' data-open-form-button='Donate now' style='--givewp-primary-color: #af272f; --givewp-secondary-color: #5F7385;'></div>
+<!-- Static Donation Form (fallback for offline/local viewing) -->
+<div id="static-donation-form-rose-unterstuetzen"></div>
+<script>
+(function() {
+  fetch('../../donation_fragment.html')
+    .then(response => response.text())
+    .then(html => {
+      document.getElementById('static-donation-form-rose-unterstuetzen').innerHTML = html;
+    })
+    .catch(err => console.log('Could not load donation fragment:', err));
+})();
+</script>
+</div>
 						</div>
 				</div>
 					</div>
